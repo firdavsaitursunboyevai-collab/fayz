@@ -113,14 +113,14 @@ const Home = () => {
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image10} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Issiq non</h3>
+            <h3 className="mt-3 px-4 text-2xl">Non salat</h3>
             <p className="px-4 text-gray-600">6 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">200 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image11} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Jo'xori sho'rva</h3>
+            <h3 className="mt-3 px-4 text-2xl">Jo'xori salat</h3>
             <p className="px-4 text-gray-600">22 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">300 g</p>
           </article>
@@ -134,7 +134,7 @@ const Home = () => {
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image13} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Qora-chanqoq</h3>
+            <h3 className="mt-3 px-4 text-2xl">Bery</h3>
             <p className="px-4 text-gray-600">15 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">1 litr</p>
           </article>
@@ -148,7 +148,7 @@ const Home = () => {
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image15} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Apelsin soki</h3>
+            <h3 className="mt-3 px-4 text-2xl">Orange</h3>
             <p className="px-4 text-gray-600">12 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">1 litr</p>
           </article>
