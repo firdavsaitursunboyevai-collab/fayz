@@ -13,7 +13,6 @@ const Header = () => {
 
   const closeMenu = () => setIsOpen(false);
 
-  // Aktiv va oddiy holat uchun umumiy stillar funksiyasi
   const getLinkClass = ({ isActive }) =>
     `rounded-lg px-4 py-3 transition md:px-3 md:py-2 ${
       isActive

@@ -50,114 +50,114 @@ const Home = () => {
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Oilaviy set</h3>
+            <p className="px-4 text-gray-600">129 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">1 200 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image2} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Do'stlar seti</h3>
+            <p className="px-4 text-gray-600">159 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">1 500 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image3} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Premium set</h3>
+            <p className="px-4 text-gray-600">189 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">1 800 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image4} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">O'zbek oshi</h3>
+            <p className="px-4 text-gray-600">45 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">500 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image5} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Tandir somsa</h3>
+            <p className="px-4 text-gray-600">12 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">180 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image6} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Qo'ziqorinli lag'mon</h3>
+            <p className="px-4 text-gray-600">38 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">450 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image7} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Tovuqli pasta</h3>
+            <p className="px-4 text-gray-600">42 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">400 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image8} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Fayz pizza</h3>
+            <p className="px-4 text-gray-600">55 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">500 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image9} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">KFC tovuq</h3>
+            <p className="px-4 text-gray-600">49 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">400 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image10} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Issiq non</h3>
+            <p className="px-4 text-gray-600">6 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">200 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image11} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Jo'xori sho'rva</h3>
+            <p className="px-4 text-gray-600">22 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">300 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image12} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Sabzavotli salat</h3>
+            <p className="px-4 text-gray-600">28 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">300 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image13} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Qora-chanqoq</h3>
+            <p className="px-4 text-gray-600">15 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">1 litr</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image14} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Coca-Cola</h3>
+            <p className="px-4 text-gray-600">12 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">1 litr</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image15} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Apelsin soki</h3>
+            <p className="px-4 text-gray-600">12 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">1 litr</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image16} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">xxxxx</h3>
-            <p className="px-4 text-gray-600">xxxxx</p>
-            <p className="px-4 pb-4 text-sm text-gray-400">xxxxx</p>
+            <h3 className="mt-3 px-4 text-2xl">Tabiiy apelsin</h3>
+            <p className="px-4 text-gray-600">15 000 so'm</p>
+            <p className="px-4 pb-4 text-sm text-gray-400">1 litr</p>
           </article>
 
         </div>
