@@ -1,26 +1,24 @@
 import { Link } from "react-router-dom";
 import chefImg from "./chef.png"; 
+import { useLanguage } from "../../i18n";
 
 const About = () => {
+  const { t } = useLanguage();
   return (
     <main className="mx-auto max-w-7xl px-6 py-6">
       <div className="mb-6 flex items-center gap-3 text-gray-400">
         <Link to="/" className="text-gray-600 hover:text-[#6D28D9]">
-          Bosh sahifa
+          {t("home")}
         </Link>
         <span>/</span>
-        <span className="text-gray-700">Biz haqimizda</span>
+        <span className="text-gray-700">{t("about")}</span>
       </div>
 
       <section className="mb-14 grid grid-cols-1 items-center gap-8 lg:grid-cols-2">
         <div>
-          <h1 className="mb-5 text-4xl font-bold">Biz haqimizda</h1>
+          <h1 className="mb-5 text-4xl font-bold">{t("aboutTitle")}</h1>
           <p className="text-lg leading-8 text-gray-600">
-            Fayz cafe — Toshkent shahri va Toshkent viloyatining
-            Bo'stonliq tumanida faoliyat yurituvchi mashhur milliy va oilaviy
-            taomlar tarmog'i. Tarmoq o'zining halol oshxonasi, shinam oilaviy
-            muhiti hamda mahalliy aholi va sayyohlar uchun yaratilgan qulay
-            sharoitlari bilan keng tanilgan.
+            {t("aboutText")}
           </p>
         </div>
 
@@ -34,18 +32,18 @@ const About = () => {
       </section>
 
       <section className="mb-14">
-        <h2 className="mb-6 text-3xl font-semibold">Bizning filiallar</h2>
+        <h2 className="mb-6 text-3xl font-semibold">{t("branches")}</h2>
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           <article className="cursor-pointer rounded-3xl bg-white p-6 shadow-md hover:shadow-xl">
             <h3 className="mb-3 text-2xl font-semibold">
-              Fayz cafe Oilaviy Kafe
+              {t("familyCafe")}
             </h3>
-            <p className="mb-1 text-gray-500">G'azalkent, Do'maloq mahallasi</p>
+            <p className="mb-1 text-gray-500">{t("gazalkentAddress")}</p>
             <p className="mb-4 text-gray-500">
-              Ozodlik ko'chasi (asosiy trassa usti)
+              {t("gazalkentStreet")}
             </p>
             <p className="mb-4 text-lg  text-orange-500">
-              Har kuni 09:00 – 23:00
+              {t("dailyTime")}
             </p>
             <p className="mb-4  text-gray-600">
               Keng oilaviy zal, alohida kabinkalar, ochiq terrasa, bolalar o'yin
@@ -85,11 +83,9 @@ const About = () => {
           </article>
 
           <article className="cursor-pointer rounded-3xl bg-white p-6 shadow-md hover:shadow-xl">
-            <h3 className="mb-3 text-2xl font-semibold">
-              Fayz Mount tog' kafesi
-            </h3>
-            <p className="mb-1 text-gray-500">Chimyon va Amirsoy hududi</p>
-            <p className="mb-4 text-gray-500">Amirsoy ko'chasi</p>
+            <h3 className="mb-3 text-2xl font-semibold">{t("mountainCafe")}</h3>
+            <p className="mb-1 text-gray-500">{t("mountainAddress")}</p>
+            <p className="mb-4 text-gray-500">{t("amirsoyStreet")}</p>
             <p className="mb-4 text-lg  text-orange-500">
               Har kuni 08:00 – 22:00
             </p>
@@ -154,59 +150,57 @@ const About = () => {
       </section>
 
       <section className="mb-14">
-        <h2 className="mb-6 text-3xl font-semibold">Bizning menyu</h2>
+        <h2 className="mb-6 text-3xl font-semibold">{t("ourMenu")}</h2>
         <p className="mb-6 max-w-4xl text-lg leading-8 text-gray-600">
-          Menyuda o'zbek milliy taomlari, yevropa oshxonasi va fast-fud
-          yo'nalishlari jamlangan.
+          {t("menuText")}
         </p>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           <article className="cursor-pointer rounded-3xl bg-white p-6 shadow-md hover:shadow-xl">
-            <h3 className="mb-3 text-xl font-semibold">Milliy taomlar</h3>
+            <h3 className="mb-3 text-xl font-semibold">{t("national")}</h3>
             <p className=" text-gray-600">
               Osh, manti, tandir somsa, ko'za sho'rva, lag'mon, do'lma, norin,
               qozon kabob va xasip.
             </p>
           </article>
           <article className="cursor-pointer rounded-3xl bg-white p-6 shadow-md hover:shadow-xl">
-            <h3 className="mb-3 text-xl font-semibold">Shashlik va steyk</h3>
+            <h3 className="mb-3 text-xl font-semibold">{t("barbecue")}</h3>
             <p className=" text-gray-600">
               Ko'mirda pishirilgan tovuq, qiyma, jaz, rulet va qo'ziqorinli
               kaboblar hamda steyklar.
             </p>
           </article>
           <article className="cursor-pointer rounded-3xl bg-white p-6 shadow-md hover:shadow-xl">
-            <h3 className="mb-3 text-xl font-semibold">Yevropa va fast-fud</h3>
+            <h3 className="mb-3 text-xl font-semibold">{t("europeanFastFood")}</h3>
             <p className=" text-gray-600">
               Burger, pitsa, lavash, xot-dog, fri kartoshkasi, salatlar va
               shirinliklar.
             </p>
           </article>
           <article className="cursor-pointer rounded-3xl bg-white p-6 shadow-md hover:shadow-xl">
-            <h3 className="mb-3 text-xl font-semibold">Ichimliklar</h3>
+            <h3 className="mb-3 text-xl font-semibold">{t("drinks")}</h3>
             <p className=" text-gray-600">
-              Mevali va ko'k-qora choylarning keng tanlovi, tabiiy qahvalar va
-              salqin ichimliklar.
+              {t("beverageText")}
             </p>
           </article>
         </div>
       </section>
 
       <section className="mb-14">
-        <h2 className="mb-6 text-3xl font-semibold">Narx va qulayliklar</h2>
+        <h2 className="mb-6 text-3xl font-semibold">{t("prices")}</h2>
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
           <article className="cursor-pointer rounded-3xl bg-white p-6 shadow-md hover:shadow-xl">
             <h3 className="mb-4 text-xl font-semibold">
-              Bir kishi uchun o'rtacha hisob
+              {t("averageBill")}
             </h3>
-            <p className="mb-2 text-gray-600">Shahar filiallari va G'azalkent</p>
+            <p className="mb-2 text-gray-600">{t("cityAverage")}</p>
             <p className="mb-5 text-2xl font-semibold">50 000 – 100 000 so'm</p>
             <p className="mb-2 text-gray-600">
-              Chimyon va Amirsoy tog' filiali
+              {t("mountainAverage")}
             </p>
             <p className="text-2xl font-semibold">100 000 – 150 000 so'm</p>
           </article>
           <article className="cursor-pointer rounded-3xl bg-white p-6 shadow-md hover:shadow-xl">
-            <h3 className="mb-4 text-xl font-semibold">Siz uchun qulayliklar</h3>
+            <h3 className="mb-4 text-xl font-semibold">{t("conveniences")}</h3>
             <p className="mb-3 text-gray-600">
               Naqd pul va bank kartalari orqali to'lov qilish mumkin.
             </p>
@@ -221,13 +215,9 @@ const About = () => {
       </section>
 
       <section className="mb-10 rounded-3xl bg-orange-50 p-8 shadow-md">
-        <h2 className="mb-3 text-2xl font-semibold">Eslatma</h2>
+        <h2 className="mb-3 text-2xl font-semibold">{t("notice")}</h2>
         <p className="mb-6 max-w-3xl text-lg leading-8 text-gray-600">
-          Mehmonlar taomlarning mazasini, yangi yopilgan issiq nonlarni va
-          oilaviy hordiq uchun qulay muhitni yuqori baholashadi. Dam olish
-          kunlari, ayniqsa shanba va yakshanba tushdan keyin mehmonlar oqimi
-          ko'p bo'ladi, shuning uchun joylarni oldindan band qilib qo'yishni
-          tavsiya qilamiz.
+          {t("noticeText")}
         </p>
       </section>
     </main>

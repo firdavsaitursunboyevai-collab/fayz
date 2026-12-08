@@ -16,8 +16,10 @@ import image13 from "./bery.jpg";
 import image14 from "./cola.jpg";
 import image15 from "./orange.jpg";
 import image16 from "./apelsinn.jpg";
+import { useLanguage } from "../../i18n";
 
 const Home = () => {
+  const { t } = useLanguage();
   return (
     <main className="w-full">
       <div className="relative h-[520px] w-full sm:h-[600px] lg:h-[700px]">
@@ -29,12 +31,11 @@ const Home = () => {
             <h1 className="mb-4 text-4xl font-bold sm:text-5xl">Fayz Cafe</h1>
 
             <p className="mb-7 text-base leading-7 sm:text-xl sm:leading-8">
-              Sizning sevimli taomlaringizni toping va buyurtma qiling! Mazali
-              taomlar, sifatli xizmat va qulay sharoit!
+              {t("hero")}
             </p>
 
             <button className="cursor-pointer rounded-lg bg-orange-500 px-6 py-3 font-semibold text-white shadow-lg hover:bg-orange-600 sm:px-8">
-              Buyurtma berish
+              {t("order")}
             </button>
             </div>
           </div>
@@ -43,91 +44,91 @@ const Home = () => {
      
   
       <div className="max-w-7xl mx-auto px-8 py-12">
-        <h1 className="text-4xl text-center mb-10">Bizning mahsulotlarimiz</h1>
+        <h1 className="text-4xl text-center mb-10">{t("products")}</h1>
 
-        <h2 className="text-3xl mb-6">Setlar</h2>
+        <h2 className="text-3xl mb-6">{t("sets")}</h2>
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Oilaviy set</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("familySet")}</h3>
             <p className="px-4 text-gray-600">129 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">1 200 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image2} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Do'stlar seti</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("friendsSet")}</h3>
             <p className="px-4 text-gray-600">159 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">1 500 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image3} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Premium set</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("premiumSet")}</h3>
             <p className="px-4 text-gray-600">189 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">1 800 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image4} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">O'zbek oshi</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("uzbekPilaf")}</h3>
             <p className="px-4 text-gray-600">45 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">500 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image5} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Tandir somsa</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("tandirSamosa")}</h3>
             <p className="px-4 text-gray-600">12 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">180 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image6} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Qo'ziqorinli lag'mon</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("mushroomLagman")}</h3>
             <p className="px-4 text-gray-600">38 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">450 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image7} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Tovuqli pasta</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("chickenPasta")}</h3>
             <p className="px-4 text-gray-600">42 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">400 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image8} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Fayz pizza</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("pizza")}</h3>
             <p className="px-4 text-gray-600">55 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">500 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image9} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">KFC tovuq</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("kfcChicken")}</h3>
             <p className="px-4 text-gray-600">49 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">400 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image10} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Non salat</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("breadSalad")}</h3>
             <p className="px-4 text-gray-600">6 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">200 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image11} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Jo'xori salat</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("cornSalad")}</h3>
             <p className="px-4 text-gray-600">22 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">300 g</p>
           </article>
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image12} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Sabzavotli salat</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("vegetableSalad")}</h3>
             <p className="px-4 text-gray-600">28 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">300 g</p>
           </article>
@@ -155,7 +156,7 @@ const Home = () => {
 
           <article className="bg-white rounded-3xl shadow-md hover:shadow-xl cursor-pointer overflow-hidden">
             <img src={image16} alt="" className="w-full h-60 object-cover" />
-            <h3 className="mt-3 px-4 text-2xl">Tabiiy apelsin</h3>
+            <h3 className="mt-3 px-4 text-2xl">{t("tabiiyOrange")}</h3>
             <p className="px-4 text-gray-600">15 000 so'm</p>
             <p className="px-4 pb-4 text-sm text-gray-400">1 litr</p>
           </article>
@@ -169,13 +170,13 @@ const Home = () => {
           <div className="absolute inset-0 flex items-end bg-black/40 p-6">
             <div className="text-white">
               <h2 className="text-3xl font-bold">Fayz Cafe</h2>
-              <p className="text-lg">Oilaviy dasturxon, halol va mazali taomlar</p>
+              <p className="text-lg">{t("familyAnniversary")}</p>
             </div>
           </div>
         </div>
 
         <div className="rounded-3xl bg-white p-6 shadow-md hover:shadow-xl cursor-pointer">
-          <h3 className="mb-3 text-xl font-semibold text-gray-900">Telefon</h3>
+          <h3 className="mb-3 text-xl font-semibold text-gray-900">{t("phone")}</h3>
 
           <p className="mb-2 text-gray-600">
             <a href="tel:+998997620707" className="font-medium text-gray-900 hover:text-orange-500">
@@ -200,7 +201,7 @@ const Home = () => {
         </div>
 
         <div className="rounded-3xl bg-white p-6 shadow-md hover:shadow-xl cursor-pointer">
-          <h3 className="mb-3 text-xl font-semibold text-gray-900">Ish vaqti</h3>
+          <h3 className="mb-3 text-xl font-semibold text-gray-900">{t("workTime")}</h3>
 
           <p className="mb-2 text-gray-600">
             G'azalkent: <span className="font-medium text-gray-900">09:00 – 23:00</span>
@@ -212,69 +213,67 @@ const Home = () => {
 
         <div className="rounded-3xl bg-orange-50 p-6 shadow-md">
           <p className="leading-7 text-gray-700">
-            Shanba va yakshanba kunlari tushdan keyin mehmonlar ko'p bo'ladi.
-            Joyingizni oldindan band qilib qo'ying.
+            {t("familySetDescription")}
           </p>
         </div>
       </div>
 
       <div className="self-start rounded-3xl bg-white p-8 shadow-xl">
-        <h2 className="mb-2 text-3xl font-bold text-gray-900">Xabar qoldiring</h2>
+        <h2 className="mb-2 text-3xl font-bold text-gray-900">{t("leaveMessage")}</h2>
         <p className="mb-6 text-gray-500">
-          Stol band qilish yoki savollaringiz bo'lsa, yozing. Tez orada siz
-          bilan bog'lanamiz.
+          {t("messageIntro")}
         </p>
 
         <form  className="flex flex-col gap-5">
           <div>
-            <label className="mb-2 block font-medium text-gray-700">Ismingiz</label>
+            <label className="mb-2 block font-medium text-gray-700">{t("name")}</label>
             <input
               type="text"
               required
-              placeholder="Ismingizni kiriting"
+              placeholder={t("namePlaceholder")}
               className="w-full rounded-xl bg-orange-50 px-4 py-3 outline-none focus:ring-2 focus:ring-orange-400"
             />
           </div>
 
           <div>
             <label className="mb-2 block font-medium text-gray-700">
-              Telefon raqamingiz
+              {t("phoneNumber")}
             </label>
             <input
               type="tel"
               required
-              placeholder="+998 __ ___ __ __"
+              placeholder={t("phonePlaceholder")}
               className="w-full rounded-xl bg-orange-50 px-4 py-3 outline-none focus:ring-2 focus:ring-orange-400"
             />
           </div>
 
           <div>
-            <label className="mb-2 block font-medium text-gray-700">Filial</label>
+            <label className="mb-2 block font-medium text-gray-700">{t("branch")}</label>
             <select className="w-full cursor-pointer rounded-xl bg-orange-50 px-4 py-3 outline-none focus:ring-2 focus:ring-orange-400">
-              <option>G'azalkent Oilaviy kafe</option>
-              <option>Chimyon va Amirsoy (Tog' kafesi)</option>
-              <option>Toshkent shahri</option>
+              <option>{t("gazalkentBranch")}</option>
+              <option>{t("mountainBranch")}</option>
+              <option>{t("tashkentBranch")}</option>
             </select>
           </div>
 
           <div>
             <label className="mb-2 block font-medium text-gray-700">
-              Nima haqida yozmoqchisiz?
+              {t("topic")}
             </label>
             <select className="w-full cursor-pointer rounded-xl bg-orange-50 px-4 py-3 outline-none focus:ring-2 focus:ring-orange-400">
-              <option>Stol band qilish</option>
-              <option>Yetkazib berish</option>
-              <option>To'y oshi yoki banket</option>
-              <option>Kottej band qilish</option>
-              <option>Fikr yoki taklif</option>
+              <option>{t("tableBooking")}</option>
+              <option>{t("delivery")}</option>
+              <option>{t("wedding")}</option>
+              <option>{t("cottage")}</option>
+              <option>{t("feedback")}</option>
             </select>
           </div>
 
           <div>
-            <label className="mb-2 block font-medium text-gray-700">Xabaringiz</label>
+            <label className="mb-2 block font-medium text-gray-700">{t("message")}</label>
             <textarea
               rows="4"
-              placeholder="Masalan: shanba kuni soat 18:00 ga 6 kishilik stol kerak..."
+              placeholder={t("messagePlaceholder")}
               className="w-full resize-none rounded-xl bg-orange-50 px-4 py-3 outline-none focus:ring-2 focus:ring-orange-400"
             ></textarea>
           </div>
@@ -283,7 +282,7 @@ const Home = () => {
             type="submit"
             className="w-full cursor-pointer rounded-xl bg-orange-500 py-3 text-lg font-semibold text-white shadow-lg hover:bg-orange-600"
           >
-            Xabar yuborish
+            {t("sendMessage")}
           </button>
         </form>
       </div>
