@@ -51,7 +51,7 @@ export const translations = {
     sum: "so'm",
     tabiiyOrange: "Tabiiy apelsin",
     peanutCake: "Yeryong'oq torti", chocolateCake: "Shokoladli tort",
-    iceCreamDessert: "Muzqaymoqli desert", fruitPie: "Meyvali pirog",
+    iceCreamDessert: "Muzqaymoqli desert", fruitPie: "Mevali pirog",
     gazalkentBranch: "G'azalkent Oilaviy kafe",
     mountainBranch: "Chimyon va Amirsoy (Tog' kafesi)",
     tashkentBranch: "Toshkent shahri",
